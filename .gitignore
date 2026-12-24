@@ -1,0 +1,7 @@
+# never commit real configs
+config.plist
+config.*.plist
+!config.example.plist
+smbios*
+*.panic
+*.dmg
